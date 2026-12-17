@@ -1,5 +1,18 @@
 # Change Log
 
+### 1.16.0
+
+#### Improvements
+
+- Add AI Enhancements can now be run again after it has been applied, so AI skills and instructions can be regenerated at any time, for example after changing the BSP or updating the AI Assistant; the button is disabled while a run is in progress
+- Updated the built-in user guide with per-profile AI Assistant setup, GitHub Copilot Chat requirements, and troubleshooting for AI-assisted project handoff.
+
+#### Bug Fixes
+
+- Fixed Add AI Enhancements showing a "command not found" error when clicked before the AI Assistant finished starting; it now asks you to try again in a moment
+- Fixed Add AI Enhancements reporting success and opening Chat when the AI Assistant failed to generate the files; with an AI Assistant that reports readiness, the button also stays disabled until the AI Assistant is ready, with a tooltip that explains why
+- Fixed the Program and Erase mode menus on the Application tab: they are no longer transparent, follow the theme colors, and show keyboard focus separately from mouse hover
+
 ### 1.14.0
 
 #### Bug Fixes
